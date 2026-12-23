@@ -14,11 +14,11 @@ Disclosing your AI usage helps others to understand your open source contributio
 
 ## Installation
 
-As a Claude Code plugin:
+In Claude Code, with the Dimwittery plugin, which brings the other Dimwit skills too:
 
 ```
 /plugin marketplace add DimwitLabs/Dimwittery
-/plugin install ai-declare@dimwittery
+/plugin install dimwittery@dimwittery
 ```
 
 For other agents, clone the repository and copy its `ai-declare` folder into your agent's skills directory:
