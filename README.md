@@ -14,17 +14,26 @@ Disclosing your AI usage helps others to understand your open source contributio
 
 ## Installation
 
-Drop the skill into your agent's skills directory. For example:
+As a Claude Code plugin:
+
+```
+/plugin marketplace add DimwitLabs/dimwittery
+/plugin install ai-declare@dimwittery
+```
+
+For other agents, clone the repository and copy its `ai-declare` folder into your agent's skills directory:
 
 ```bash
+git clone https://github.com/DimwitLabs/ai-declare.git
+
 # pi
-git clone https://github.com/yujqiao/ai-declare.git ~/.pi/agent/skills/ai-declare
+cp -r ai-declare/ai-declare ~/.pi/agent/skills/
 
 # Claude Code
-git clone https://github.com/yujqiao/ai-declare.git ~/.claude/skills/ai-declare
+cp -r ai-declare/ai-declare ~/.claude/skills/
 
 # Codex
-git clone https://github.com/yujqiao/ai-declare.git ~/.codex/skills/ai-declare
+cp -r ai-declare/ai-declare ~/.codex/skills/
 ```
 
 ## Usage
@@ -51,3 +60,7 @@ The skill creates/updates `AI-DECLARATION.md` and adds a badge to your `README.m
 
 - [AI-DECLARATION.md spec](https://ai-declaration.md)
 - [Spec repo](https://github.com/DimwitLabs/AI-DECLARATION.md)
+
+## Credit
+
+The [AI-DECLARATION.md](https://ai-declaration.md) spec is Dimwit's own. [Yujia Qiao](https://github.com/yujqiao/ai-declare) wrote the first skill for it, and this repository began as a copy of that. The skill here now works directly with the API.
