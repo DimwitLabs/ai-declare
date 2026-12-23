@@ -1,0 +1,13 @@
+{
+  "name": "ai-declare",
+  "version": "0.1.0",
+  "description": "Declares how much AI went into a repository, following the AI-DECLARATION.md spec.",
+  "author": {
+    "name": "DimwitLabs",
+    "url": "https://github.com/DimwitLabs"
+  },
+  "homepage": "https://github.com/DimwitLabs/ai-declare",
+  "license": "MIT",
+  "skills": ["./ai-declare"],
+  "icon": "./icon.png"
+}
