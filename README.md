@@ -17,7 +17,7 @@ Disclosing your AI usage helps others to understand your open source contributio
 As a Claude Code plugin:
 
 ```
-/plugin marketplace add DimwitLabs/dimwittery
+/plugin marketplace add DimwitLabs/Dimwittery
 /plugin install ai-declare@dimwittery
 ```
 
