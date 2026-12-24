@@ -45,6 +45,10 @@ cp -r ai-declare/ai-declare ~/.codex/skills/
 
 The skill creates/updates `AI-DECLARATION.md` and adds a badge to your `README.md`, then validates the result against the [spec API](https://ai-declaration.md/api/) so mistakes are caught rather than shipped.
 
+### What leaves your machine
+
+The skill talks to the [AI-DECLARATION.md API](https://ai-declaration.md/api/), which Dimwit runs. It fetches the spec's versions, levels and processes, then sends the `AI-DECLARATION.md` file it just wrote to be validated. The API checks the text and returns the result without storing it. Nothing else is sent.
+
 ### Levels
 
 | Level | Meaning |
